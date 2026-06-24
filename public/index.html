@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Short Video Scraper</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Short Video Scraper</h1>
+    <div class="controls">
+        <input type="text" id="query" placeholder="Search for short videos..." value="labubu">
+        <select id="count">
+            <option value="5">5</option>
+            <option value="10">10</option>
+            <option value="15">15</option>
+        </select>
+        <button id="Searchbtn">Search</button>
+    </div>
+    <p id="status"></p>
+    <div class="download-bar" id="download">
+        <button id="DwnldBtn">Download All</button>
+    </div>
+    <div id="results" class="grid"></div>
+    <script src="app.js"></script>
+</body>
+</html>
