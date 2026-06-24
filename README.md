@@ -1,0 +1,1 @@
+This is a short video scraper project and it helps to search and download short videos according to a limit of your choice.The application fetches relevant video results, including thumbnails, titles, sources, and durations, and displays them in an interactive user interface.
